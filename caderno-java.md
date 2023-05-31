@@ -14,8 +14,8 @@ https://github.com/jezrreloriginal/-java/blob/main/Main.java <br/>
 
 * Atividade 4 https://github.com/jezrreloriginal/-java/blob/main/main%20(1).kt <br/>
 
-* Atividade 5 <br/> 
+* Atividade 5 https://github.com/jezrreloriginal/idade/blob/main/main%20(3).kt<br/> 
 
-* Atividade 6 <br/>
+* Atividade 6 https://github.com/jezrreloriginal/aulaemjava/blob/main/Main.java<br/>
 
-* Atividade 7 <br/> 
+* Atividade 7 <br/> https://github.com/jezrreloriginal/car/blob/main/main%20(4).kt
