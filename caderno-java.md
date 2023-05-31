@@ -7,6 +7,16 @@
    `  System.out.println("Olá Mundo");`
 `   }`
  `}`
-* Atividae 2 - https://github.com/jezrreloriginal/-java/blob/main/Main.java <br/>
+* Atividae 2 
+https://github.com/jezrreloriginal/-java/blob/main/Main.java <br/>
 
-* Atividade 3 - 
+* Atividade 3 <br/> 
+https://github.com/jezrreloriginal/-java/blob/main/main%20(1).kt <br/>
+
+* Atividade 4 <br/>
+
+* Atividade 5 <br/> 
+
+* Atividade 6 <br/>
+
+* Atividade 7 <br/> 
