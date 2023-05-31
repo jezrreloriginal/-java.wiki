@@ -10,10 +10,9 @@
 * Atividae 2 
 https://github.com/jezrreloriginal/-java/blob/main/Main.java <br/>
 
-* Atividade 3 <br/> 
-https://github.com/jezrreloriginal/-java/blob/main/main%20(1).kt <br/>
+* Atividade 3 https://github.com/jezrreloriginal/nome/blob/main/main%20(2).kt<br/> 
 
-* Atividade 4 <br/>
+* Atividade 4 https://github.com/jezrreloriginal/-java/blob/main/main%20(1).kt <br/>
 
 * Atividade 5 <br/> 
 
