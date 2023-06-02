@@ -1,12 +1,12 @@
 # CADERNO JAVA <BR/>
-![](https://cdna.artstation.com/p/assets/images/images/028/140/894/4k/martina-fackova-martina-fackova-spellbinding-terror-logo.jpg?1593601826)
+![](https://cdna.artstation.com/p/assets/images/images/028/140/894/4k/martina-fackova-martina-fackova-spellbinding-terror-logo.jpg?1593601826)<br/> 
 
-* Atividade 1- java - Olá Mundo
+* Atividade 1 <br/>  java - Olá Mundo
 ` public class Ola {`
   ` public static void main(String[] args) {`
    `  System.out.println("Olá Mundo");`
 `   }`
- `}`
+ `}`<br/>  <br/> 
 * Atividae 2 <br/> https://github.com/jezrreloriginal/-java/blob/main/Main.java <br/> <br/> 
 
 * Atividade 3 <br/>  https://github.com/jezrreloriginal/nome/blob/main/main%20(2).kt<br/> <br/> 
