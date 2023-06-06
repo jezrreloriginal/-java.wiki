@@ -20,5 +20,9 @@
 * Atividade 7<br/>  https://github.com/jezrreloriginal/car/blob/main/main%20(4).kt <br/> <br/> 
 
 * Atividade 8<br/> https://github.com/jezrreloriginal/-java/blob/main/Main%20(1).java <br/>  <br/> 
+
 * Atividade 9 <br/>
 https://github.com/jezrreloriginal/-java/blob/main/variaveisbolleana.kt<br/><br/>
+
+* Atividade 10 <br/>
+https://github.com/jezrreloriginal/-java/blob/main/funcoeskotlin2 <br/><br/>
