@@ -30,3 +30,7 @@ https://github.com/jezrreloriginal/-java/blob/main/funcoeskotlin2 <br/><br/>
 * Atividade 11 <br/>
 https://github.com/jezrreloriginal/-java/commit/2b77dc7c35f12e054e2268c3c37043fd8112b359
 <br/><br/>
+
+* Atividade 12 <br/>
+
+<br/><br/>
