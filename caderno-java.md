@@ -66,4 +66,13 @@ coloque o código abaixo e dê play para ver o funcionamento:
 
 `}`
 
+1. A função println()exibe uma mensagem na tela
+2.Em seguida a função readLine()!!solicita digitação do usuário e grava em uma variável
+3.a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é entendido pelo interpretador kotlin como um dado String, ou seja como texto.
+4.É necessário então transformar o dado Stringpara Int(inteiro) usando a função .toInt()como no exemplonum1.toInt()
+
+
+
+
 <br/><br/>
+
